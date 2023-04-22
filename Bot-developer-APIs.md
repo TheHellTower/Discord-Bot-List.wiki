@@ -2,14 +2,18 @@
 To get your authorisation token, go to your bot edit page, and use the authorisation tab. You can post server count and get users that have liked a specific bot. Pass this authorisation token in a header. Both of these requests will be ratelimited.
 
 # Sending requests
-API Endpoint   Method   Function
-/api/auth/liked/:botid  GET   Get a list of users that have liked this bot within the last 12 hours
-/api/auth/stats/:botid  POST  Post server count
+| API Endpoint          | Method | Function                                                                       |
+| --------------------- | ------ | ------------------------------------------------------------------------------ |
+| `/api/auth/liked/:botid` | GET    | Get a list of users that have liked this bot within the last 12 hours          |
+| `/api/auth/stats/:botid` | POST   | Post server count                                                              |
+
 (Make sure you include the domain in the url)
 
 Here are some language specific examples:
 
-NodeJS
+## NodeJS
+
+```js
 var requestOptions = {
   method: 'GET/POST', // Choose the appropriate method
   headers: {
@@ -23,7 +27,11 @@ fetch(URL, requestOptions) // Check the table above for url
   .then(response => response.text())
   .then(console.log)
   .catch(console.error);
-Python
+```
+
+## Python
+
+```py
 payload = "{\"server_count\": 1500}" # Replace this number with the server count
 headers = {
   'authorization': 'YOUR_AUTH_TOKEN',
@@ -32,7 +40,11 @@ headers = {
 
 response = requests.request("GET/POST", URL, headers=headers, data = payload) # Check the table above for url and choose the appropriate method
 print(response.text.encode('utf8'))
-cURL
+```
+
+## cURL
+
+```python
 curl -H "Content-Type: application/json" \
      -H "Authorization: YOUR_AUTH_TOKEN" \
      -X GET/POST \
@@ -41,3 +53,4 @@ curl -H "Content-Type: application/json" \
 
 # Check the table above for url and replace the number with the server count
 # Also, choose the appropriate method
+```
