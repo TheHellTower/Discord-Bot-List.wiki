@@ -7,7 +7,7 @@ To get your authorisation token, go to your bot edit page, and use the authorisa
 | `/api/auth/liked/:botid` | GET    | Get a list of users that have liked this bot within the last 12 hours          |
 | `/api/auth/stats/:botid` | POST   | Post server count                                                              |
 
-(Make sure you include the domain in the url)
+<sub>(Make sure you include the domain in the url)</sub>
 
 Here are some language specific examples:
 
