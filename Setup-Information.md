@@ -19,10 +19,10 @@ cd Discord-Bot-List
 ```
 ```
 Windows:
-copy config-example.json config.json
+copy .env.example .env
 
 Linux:
-cp config-example.json config.json
+cp .env.example .env
 ```
 
 - Fill in the config file. [(Help)](https://github.com/TheHellTower/Discord-Bot-List/wiki/Setup-Information#config)
